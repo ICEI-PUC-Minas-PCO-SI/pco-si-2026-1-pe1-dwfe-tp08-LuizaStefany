@@ -5,8 +5,8 @@ Nesta atividade, você fazer exercícios de programação para vai praticar a ma
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Luiza Stefany Romão Da Silva
+- Matricula: 899094
 
 ## Prints do console do navegador
 
