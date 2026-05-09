@@ -12,9 +12,9 @@ Nesta atividade, você fazer exercícios de programação para vai praticar a ma
 
 ![Titulos](public/images/listagemtitulos.png)
 
-[Media](public/images/media.png)
+![Media](public/images/media.png)
 
-[Verificações](public/images/verificacoes.png)
+![Verificacoes](public/images/verificacoes.png)
 
 ![Pagina](public/images/paginacomresumo.png)
 
