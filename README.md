@@ -10,12 +10,12 @@ Nesta atividade, você fazer exercícios de programação para vai praticar a ma
 
 ## Prints do console do navegador
 
-![Titulos](public/imagens/listagemtitulos.png)
+![Titulos](public/images/listagemtitulos.png)
 
-[Media](public/imagens/media.png)
+[Media](public/images/media.png)
 
-[Verificações](public/imagens/verificacoes.png)
+[Verificações](public/images/verificacoes.png)
 
-![Pagina](public/imagens/paginacomresumo.png)
+![Pagina](public/images/paginacomresumo.png)
 
-![APagina](public/imagens/pagina.png)
+![APagina](public/images/pagina.png)
